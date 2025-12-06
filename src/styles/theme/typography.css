@@ -1,0 +1,9 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-fira: 'Fira Sans', sans-serif;
+  --font-source: 'Source Sans Pro', sans-serif;
+
+  --shadow-navbar: 0px 3px 0px 0px rgba(0, 0, 0, 0.15);
+  --shadow-card: 0px 14.64px 19.52px 0px #0000001a;
+}

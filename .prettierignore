@@ -1,0 +1,10 @@
+node_modules
+bun.lock
+yarn.lock
+package-lock.json
+public
+coverage
+.env
+routeTree.gen.ts
+.gitlab/*
+functions/lib/*

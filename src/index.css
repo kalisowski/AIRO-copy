@@ -1,0 +1,19 @@
+@import 'tailwindcss';
+@import './styles/theme/colors.css' layer(theme);
+@import './styles/theme/typography.css' layer(theme);
+@import './styles/theme/shadows.css' layer(theme);
+@import './styles/leaflet.css' layer(leaflet);
+
+@import 'tw-animate-css';
+
+@layer base {
+  body {
+    @apply bg-background-default;
+  }
+}
+
+@utility scrollbar-hidden {
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}

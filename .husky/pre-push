@@ -1,0 +1,17 @@
+#!/bin/sh
+
+echo 'Running pre-push checks...'
+
+echo 'Running lint check...'
+bun check:lint || (echo 'Linting issues found ❌'; false)
+
+echo 'Running format check...'
+bun check:format || (echo 'Formatting issues found ❌'; false)
+
+echo 'Running type check...'
+bun check:types || (echo 'Typescript issues found ❌'; false)
+
+echo 'Running build...'
+bun run build || (echo 'Build issues found ❌'; false)
+
+echo 'All checks passed ✅'
